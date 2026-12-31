@@ -13,7 +13,11 @@ I’m a second-year PhD student in Psychology at the University of Chicago, fort
 Please see my [CV]({{ "/files/CV.pdf" | relative_url }}) for more details.
 
 ### Research Interests
-My research examines **how micro-level individual behaviors can unintentionally produce harmful macro-level outcomes** such as bias, stereotypes, and social hierarchy. I focus on **collective dynamics** in both human and artificial intelligence systems, using **computational modeling and agent-based simulations** to test and refine psychological theory. In particular, I study how intelligent agents learn, coordinate, and sometimes systematically fail in complex social environments.
+I study **collective intelligence in human and AI systems**. I am particularly interested in how individuals learn from one another, coordinate their actions, and organize themselves into groups.
+
+My research asks how individually adaptive behaviors can produce unexpected collective outcomes. For example, how can rational social learning generate systematic bias? Why might successful cooperation eventually undermine group performance?
+
+I combine multiplayer behavioral experiments, computational cognitive modeling, multi-agent reinforcement learning, and large language models to investigate these questions.
 
 More broadly, I am interested in human cognitive science and how people think, learn, and coordinate under uncertainty. I am especially fascinated by the art-like nature of human intelligence. The human mind does not merely compute. It improvises, adapts, and creates patterns collectively.
 
@@ -26,17 +30,56 @@ More broadly, I am interested in human cognitive science and how people think, l
   <ul class="news-list">
 
     <li>
+      <span class="news-date">2026-12</span>
+      <span class="news-text">
+        My work <em>How Rewards Shape the Organization of Cooperation</em> was accepted for a poster presentation at MPA 2027! See you in Chicago!
+      </span>
+    </li>
+
+    <li>
+      <span class="news-date">2026-12</span>
+      <span class="news-text">
+        I presented <em>Cooperative Agents Specialize More but Explore Less</em> as an <strong>oral presentation</strong> at the NeurIPS 2026 Workshop on Agentic Web in Atlanta! 🎉
+        <a href="https://arxiv.org/abs/2612.07273" target="_blank" rel="noopener">[paper]</a>,
+        <a href="https://projectnanda.org/workshops/neurips26/" target="_blank" rel="noopener">[workshop]</a>
+      </span>
+    </li>
+
+    <li>
+      <span class="news-date">2026-12</span>
+      <span class="news-text">
+        Our paper <em>Rational Social Learning Makes Group Hiring More Efficient and Biased</em> is now published in <strong>PNAS Nexus</strong>! 🎉
+        <a href="https://doi.org/10.1093/pnasnexus/pgag368" target="_blank" rel="noopener">[paper]</a>,
+        <a href="https://osf.io/58nbt/" target="_blank" rel="noopener">[data]</a>,
+        <a href="https://github.com/jouisseuse/HiringMAMAB" target="_blank" rel="noopener">[code]</a>,
+        <a href="https://phys.org/news/2026-12-wisdom-pernicious-groupthink-common.html" target="_blank" rel="noopener">[press release]</a>
+      </span>
+    </li>
+
+    <li>
+      <span class="news-date">2026-11</span>
+      <span class="news-text">
+        I received both the Norman Henry Anderson Travel Award and the Norman Henry Anderson Research Award again this autumn! 🎉
+      </span>
+    </li>
+
+    <li>
+      <span class="news-date">2026-11</span>
+      <span class="news-text">
+        My work <em>The Hidden Costs of Division of Labor: Specialized Individuals Explore Less</em> was accepted for a poster presentation at the SPSP 2027 Computational Psychology Preconference! See you in Philadelphia!
+      </span>
+    </li>
+
+    <li>
       <span class="news-date">2026-10</span>
       <span class="news-text">
-        My paper <em>Rational Social Learning Makes Group Hiring More Efficient and Biased</em> was accepted for publication in <em>PNAS Nexus</em>! 🎉
-        <a href="https://osf.io/preprints/psyarxiv/nk632_v2" target="_blank" rel="noopener">[preprint]</a>,
-        <a href="https://osf.io/58nbt/overview" target="_blank" rel="noopener">[data]</a>
+        I was invited to present my research at the University of Chicago Cognition Workshop in Spring 2027!
       </span>
     </li>
 
     <li>
       <span class="news-date">2026-09</span>
-      <span class="news-text">My work <em>Cooperative agents specialize more but explore less</em> was accepted at the <a href="https://projectnanda.org/workshops/neurips26/" target="_blank" rel="noopener">NeurIPS Workshop on Agentic Web 2026</a>!</span>
+      <span class="news-text">My work <em>Cooperative Agents Specialize More but Explore Less</em> was accepted as an <strong>oral presentation</strong> at the <a href="https://projectnanda.org/workshops/neurips26/" target="_blank" rel="noopener">NeurIPS 2026 Workshop on Agentic Web</a>! <a href="https://arxiv.org/abs/2612.07273" target="_blank" rel="noopener">[arXiv]</a></span>
     </li>
 
     <li>
@@ -56,7 +99,7 @@ More broadly, I am interested in human cognitive science and how people think, l
 
     <li>
       <span class="news-date">2026-02</span>
-      <span class="news-text">I joined the program committee for <a href="https://sora.ics.uci.edu/se4ads_26/" target="_blank" rel="noopener">FSE SE4ADS 2026</a>! Looking forward to your submissions!</span>
+      <span class="news-text">I joined the program committee for <a href="https://sora.ics.uci.edu/se4ads_26/" target="_blank" rel="noopener">FSE SE4ADS 2026</a>!</span>
     </li>
 
     <li>
@@ -72,7 +115,7 @@ More broadly, I am interested in human cognitive science and how people think, l
     <li>
       <span class="news-date">2025-11</span>
       <span class="news-text">
-        My work <em>Collective Bias Emerges Even from Rational Social Learning</em> was accepted for a paper talk at MPA 2026! See you in Chicago!
+        My work <em>Rational Social Learning Makes Group Hiring More Efficient and Biased</em> was accepted for a paper talk at MPA 2026, which I have since presented in Chicago!
         <a href="https://osf.io/preprints/psyarxiv/nk632_v2" target="_blank" rel="noopener">[paper]</a>,
         <a href="https://osf.io/58nbt/overview" target="_blank" rel="noopener">[data]</a>
       </span>
@@ -81,7 +124,7 @@ More broadly, I am interested in human cognitive science and how people think, l
     <li>
       <span class="news-date">2025-10</span>
       <span class="news-text">
-        My work <em>Rational Social Learning Makes Group Hiring More Efficient and Biased</em> was selected for the Spotlight Data Blitz at SPSP 2026! See you in Chicago!
+        My work <em>Collective Bias Emerges Even from Rational Social Learning</em> was selected for the Featured Data Blitz at SPSP 2026, which I have since presented in Chicago!
         <a href="https://osf.io/preprints/psyarxiv/nk632_v2" target="_blank" rel="noopener">[paper]</a>,
         <a href="https://osf.io/58nbt/overview" target="_blank" rel="noopener">[data]</a>
       </span>
@@ -108,21 +151,21 @@ More broadly, I am interested in human cognitive science and how people think, l
 
     <li>
       <span class="news-date">2025-06</span>
-      <span class="news-text">I successfully defended my master’s thesis and graduated! Many thanks to my advisors <a href="https://djrrr.github.io" target="_blank" rel="noopener">Prof. Jiarun Dai</a> and <a href="https://yuanxzhang.github.io" target="_blank" rel="noopener">Prof. Yun Zhang</a>! 🙏</span>
+      <span class="news-text">I successfully defended my master’s thesis and graduated! Many thanks to my advisors <a href="https://djrrr.github.io" target="_blank" rel="noopener">Prof. Jiarun Dai</a> and <a href="https://yuanxzhang.github.io" target="_blank" rel="noopener">Prof. Yuan Zhang</a>! 🙏</span>
     </li>
 
     <li>
       <span class="news-date">2025-02</span>
-      <span class="news-text">I was accepted to the University of Chicago Psychology PhD programam fortunate to work with <a href="https://baixuechunzi.github.io/uchicago/" target="_blank" rel="noopener"> Prof. Xuechunzi Bai</a>!</span>
+      <span class="news-text">I was accepted to the University of Chicago Psychology PhD program and am fortunate to work with <a href="https://baixuechunzi.github.io/uchicago/" target="_blank" rel="noopener"> Prof. Xuechunzi Bai</a>!</span>
     </li>
 
     <li>
       <span class="news-date">2025-01</span>
-      <span class="news-text">I joined the program committee for <a href="https://conf.researchr.org/home/icse-2025/se4ads-2025" target="_blank" rel="noopener">ICSE SE4ADS 2025</a>! Looking forward to your submissions!</span>
+      <span class="news-text">I joined the program committee for <a href="https://conf.researchr.org/home/icse-2025/se4ads-2025" target="_blank" rel="noopener">ICSE SE4ADS 2025</a>!</span>
     </li>
 
     <li>
-      <span class="news-date">2024-11</span>
+      <span class="news-date">2024-04</span>
       <span class="news-text">Presented <em>SCTrans</em> at ICSE 2024 in Lisbon, Portugal! </span>
     </li>
 

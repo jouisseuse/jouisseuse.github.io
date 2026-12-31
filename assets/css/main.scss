@@ -523,6 +523,24 @@ html[data-theme="dark"] .news-text { color: rgba(226, 232, 240, 0.90); }
   background: rgba(15, 23, 42, 0.08);
 }
 
+/* Small screens: keep every nav link visible, since the hamburger button is hidden */
+@media (max-width: 600px) {
+  #site-nav {
+    min-width: 0;
+  }
+
+  #site-nav .visible-links li {
+    padding: 0;
+  }
+
+  #site-nav .visible-links a {
+    margin: 0;
+    padding: 0.35rem 0.3rem;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+}
+
 /* Dark mode masthead */
 html[data-theme="dark"] .masthead {
   background: rgba(12, 14, 20, 0.72);

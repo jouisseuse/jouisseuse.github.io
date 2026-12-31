@@ -5,32 +5,41 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<p>You can also find my articles on <a href="{{ site.author.googlescholar }}">Google Scholar</a>. * indicates equal contribution.</p>
 
-{% include base_path %}
+<ol>
+  <li>
+    <strong><a href="https://arxiv.org/abs/2612.07273" target="_blank" rel="noopener">Cooperative Agents Specialize More but Explore Less</a></strong><br>
+    <strong>Bufan Gao</strong>, James Evans, Xuechunzi Bai<br>
+    <em>NeurIPS 2026 Workshop on Agentic Web</em> (<strong>Oral</strong>)<br>
+    <a href="https://arxiv.org/abs/2612.07273" target="_blank" rel="noopener">[arXiv]</a> <a href="https://openreview.net/forum?id=5mShERsY1S" target="_blank" rel="noopener">[OpenReview]</a>
+  </li>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+  <li>
+    <strong><a href="https://doi.org/10.1093/pnasnexus/pgag368" target="_blank" rel="noopener">Rational Social Learning Makes Group Hiring More Efficient and Biased</a></strong><br>
+    <strong>Bufan Gao</strong>, Xuechunzi Bai<br>
+    <em>PNAS Nexus</em>, 5(12), pgag368, 2026<br>
+    <a href="https://doi.org/10.1093/pnasnexus/pgag368" target="_blank" rel="noopener">[paper]</a> <a href="https://osf.io/58nbt/" target="_blank" rel="noopener">[data]</a> <a href="https://github.com/jouisseuse/HiringMAMAB" target="_blank" rel="noopener">[code]</a> <a href="https://phys.org/news/2026-12-wisdom-pernicious-groupthink-common.html" target="_blank" rel="noopener">[press release]</a>
+  </li>
 
+  <li>
+    <strong><a href="https://doi.org/10.1145/3832778" target="_blank" rel="noopener">ExplorIt: Simulation-based Fuzzing for Autonomous Driving Systems via Multi-Agent Interaction Modeling</a></strong><br>
+    <strong>Bufan Gao</strong>*, Zongan Huang*, Jiarun Dai, Kairui Yang, Yixing Luo, Yingjie Fu, Yuan Zhang, Min Yang, Tao Xie<br>
+    <em>ACM Transactions on Software Engineering and Methodology (TOSEM)</em>, 2026<br>
+    <a href="https://doi.org/10.1145/3832778" target="_blank" rel="noopener">[paper]</a>
+  </li>
 
+  <li>
+    <strong><a href="https://aclanthology.org/2025.emnlp-main.342.pdf" target="_blank" rel="noopener">Measuring Bias or Measuring the Task: Understanding the Brittle Nature of LLM Gender Biases</a></strong><br>
+    <strong>Bufan Gao</strong>, Elisa Kreiss<br>
+    <em>EMNLP 2025</em><br>
+    <a href="https://aclanthology.org/2025.emnlp-main.342.pdf" target="_blank" rel="noopener">[paper]</a> <a href="https://github.com/jouisseuse/BiasOrTask/tree/main" target="_blank" rel="noopener">[code]</a>
+  </li>
 
+  <li>
+    <strong><a href="https://dl.acm.org/doi/10.1145/3597503.3623350" target="_blank" rel="noopener">SCTrans: Constructing a Large Public Scenario Dataset for Simulation Testing of Autonomous Driving Systems</a></strong><br>
+    Jiarun Dai*, <strong>Bufan Gao</strong>*, Mingyuan Luo, Zongan Huang, Zhongrui Li, Yuan Zhang, Min Yang<br>
+    <em>ICSE 2024</em><br>
+    <a href="https://dl.acm.org/doi/10.1145/3597503.3623350" target="_blank" rel="noopener">[paper]</a> <a href="https://github.com/seclab-fudan/SCTrans" target="_blank" rel="noopener">[code]</a>
+  </li>
+</ol>
